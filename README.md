@@ -1,1 +1,2 @@
-# Git-Branch-Practical
+# Student Project
+Welcome from Developer 2
